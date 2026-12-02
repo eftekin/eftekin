@@ -1,3 +1,3 @@
 <p align="left">
-software engineer in istanbul, backend and platform focused. been on GitHub since 2020, 2425 commits across 33 repos. this week: 0h 0m coding, mostly nothing.
+software engineer in istanbul, backend and platform focused. been on GitHub since 2020, 2440 commits across 34 repos. this week: 4h 7m coding, mostly javascript.
 </p>
